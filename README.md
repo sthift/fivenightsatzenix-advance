@@ -12,9 +12,9 @@ Basado en la serie original de **Zenix Animation**.
 ## 📌 Estado del Proyecto
 * [x] Migración del proyecto a Godot Engine.
 * [x] Configuración del repositorio y flujo de trabajo.
-* [ ] Programación de puertas y luces de la oficina.
-* [ ] Inteligencia artificial de los animatrónicos.
-* [ ] Sistema de cámaras de seguridad.
+* [x] Programación de puertas y luces de la oficina.
+* [x] Inteligencia artificial de los animatrónicos.
+* [x] Sistema de cámaras de seguridad.
 
 ---
 
